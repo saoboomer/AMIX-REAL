@@ -1,0 +1,20 @@
+{
+  "name": "amix-signaling",
+  "version": "1.0.0",
+  "description": "AmiX Signaling Server",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["signaling", "webrtc", "websocket"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.16.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
